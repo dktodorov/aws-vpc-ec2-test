@@ -1,0 +1,35 @@
+# Terraform
+.terraform/
+.terraform*
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# SSH private key
+*.pem
+
+# Local .terraform directories
+**/.terraform/*
+
+# Sensitive variable files
+*.tfvars
+!terraform.tfvars
+!terraform.tfvars.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
